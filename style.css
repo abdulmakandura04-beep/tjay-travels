@@ -300,7 +300,7 @@ header{
   width: 100%;
   min-height: 100vh;
   padding: 50px 20px;
-  background-color: #f9f6f0;; 
+  background-color: #f9f6f0; 
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -396,7 +396,7 @@ header{
 }
 
 #Bookings button:hover {
-  background-color: #ffffff;
+  background-color: #00ff15;
   transform: translateY(-2px);
 }
 
@@ -493,8 +493,7 @@ header{
 }
 /*Main Footer */
 .footer {
-  background-color: #1b4332
-  color: #f8fafc; 
+  background-color: #f9f6f0; 
   text-align: center;
   font-family: system-ui, -apple-system, sans-serif;
 }
@@ -513,7 +512,7 @@ header{
 }
 
 .footer a {
-  color: #38bdf8;        
+  color: #0284c7;        
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -524,6 +523,6 @@ header{
 }
 
 .footer small {
-  color: #94a3b8;            
+  color: #0a2540;            
   font-size: 0.85rem;
 }
