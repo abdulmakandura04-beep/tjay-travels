@@ -526,3 +526,57 @@ header{
   color: #0a2540;            
   font-size: 0.85rem;
 }
+
+
+/* Mobile Responsiveness (Screens 768px and smaller) */
+@media (max-width: 768px) {
+  .travel-section {
+    padding: 40px 15px;
+  }
+
+  .travel-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .travel-info-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .info-box {
+    padding: 22px 20px;
+  }
+}
+/* Mobile Responsiveness (Screens 768px and smaller) */
+@media (max-width: 768px) {
+  .travel-section {
+    padding: 40px 15px;
+  }
+
+  .travel-section h2,
+  .popular-header h3 {
+    font-size: 1.8rem;
+  }
+
+  /* Stacks Packages & Destinations boxes vertically */
+  .travel-info-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .info-box {
+    padding: 22px 20px;
+  }
+
+  /* Stacks the 3 Popular Destinations cards vertically */
+  .travel-row {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .fig,
+  .figg,
+  .ffigg {
+    width: 100%;
+  }
+}
