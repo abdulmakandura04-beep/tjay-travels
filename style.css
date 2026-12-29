@@ -1,0 +1,529 @@
+
+/* Header Section */
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  font: 700 17.5px Inter, sans-serif; 
+  gap: 90px; 
+}
+
+header a {
+  text-decoration: none;
+  color: #1a1919;
+  font-weight: 600;
+  padding: 6px 5px;  
+}
+
+nav a{
+  transition: 15s;  
+}
+
+nav a:hover{
+  background: #e9ecff;
+  color: #111;
+}
+
+.active{
+  color: #111;
+  background: #e9ecff;  
+}
+
+.btn{
+  background: #00ff15;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: .15s;  
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+}
+
+/* Sticky glass */
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #ffffff;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #0000001a;
+}
+
+/* About Section */
+.about {
+  background-color: #f9f6f0; 
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.about-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.about p{
+  font-size: 17px;
+}
+
+.about h2 {
+  font-size: 2.4rem;
+  color: #0a2540;
+  text-align: center;
+  margin: 0 0 14px 0;
+  text-transform: uppercase;
+}
+
+/* Styled Values List */
+.values-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.values-list li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 10px;
+  font-size: 1.02rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* Custom Forest Green Checkmark Bullet */
+.values-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #1b4332;
+  font-weight: bold;
+}
+
+.figuree {
+  width: 60%;         
+  margin: 20px auto;  
+  text-align: center; 
+  background-color: #f4f7f4;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.figuree img {
+  display: block;
+  width: 100%;       
+  height: auto;   
+}
+
+.figuree figcaption {
+  margin-top: 10px;
+  color: black
+}
+
+
+/* Main Travel Section */
+.travel-section {
+  background-color: #f4f7f4;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.travel-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* Main Section Heading */
+.travel-section h2 {
+  font-size: 2.4rem;
+  color: #0a2540;
+  text-align: center;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+}
+
+.travel-section .subtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px auto;
+  line-height: 1.6;
+}
+
+/* Packages & Destinations Side-by-Side Boxes */
+.travel-info-grid {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 55px;
+}
+
+.info-box {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 28px 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.info-box h3 {
+  font-size: 1.4rem;
+  color: #1b4332;
+  margin: 0 0 18px 0;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+}
+
+/* Packages List Styling */
+.packages-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.packages-list li {
+  margin-bottom: 16px;
+}
+
+.packages-list li strong {
+  color: #1f2937;
+  font-size: 1.05rem;
+}
+
+.packages-list li p {
+  margin: 4px 0 0 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* Bullet List Styling */
+.destinations-list {
+  padding-left: 20px;
+  margin: 0;
+  line-height: 2;
+  font-size: 1.05rem;
+  color: #374151;
+}
+
+/* Popular Destinations Sub-header */
+.popular-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.popular-header h3 {
+  font-size: 2rem;
+  color: #0a2540;
+  margin: 0 0 8px 0;
+}
+
+.popular-header p {
+  color: #4b5563;
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+/* Destination Cards */
+.travel-row {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 28px;
+}
+
+.fig,
+.figg,
+.ffigg {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fig:hover,
+.figg:hover,
+.ffigg:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.fig img,
+.figg img,
+.ffigg img {
+  width: 100%;
+  height: 230px;
+  display: block;
+  object-fit: cover;
+}
+
+.fig figcaption,
+.figg figcaption,
+.ffigg figcaption {
+  padding: 24px 20px 28px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.fig figcaption h4,
+.figg figcaption h4,
+.ffigg figcaption h4 {
+  font-size: 1.2rem;
+  color: #1f2937;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.fig figcaption p,
+.figg figcaption p,
+.ffigg figcaption p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Universal reset for consistent sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Bookings Section */
+#Bookings {
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 20px;
+  background-color: #f9f6f0;; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Headings and Intro Text */
+#Bookings h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-align: center;
+  color: #0a2540;
+}
+
+#Bookings > p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  text-align: center;
+  margin-bottom: 30px;  
+  line-height: 1.5;
+}
+
+/* Form Container */
+#Bookings form {
+  background: rgba(255, 255, 255, 0.95);
+  color: #1e293b;
+  padding: 35px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Hide the extra <br> tags inside the form so CSS spacing looks clean */
+#Bookings form br {
+  display: none;
+}
+
+/* Labels */
+#Bookings label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 16px;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+#Bookings label:first-of-type {
+  margin-top: 0;
+}
+
+/* Inputs, Dropdowns, and Textarea */
+#Bookings input[type="text"],
+#Bookings input[type="email"],
+#Bookings input[type="tel"],
+#Bookings select,
+#Bookings textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #f8fafc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Highlight effect */
+#Bookings input:focus,
+#Bookings select:focus,
+#Bookings textarea:focus {
+  outline: none;
+  border-color: #0284c7;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.2);
+}
+
+#Bookings textarea {
+  resize: vertical;
+}
+
+/* BOOK NOW Button */
+#Bookings button {
+  margin-top: 25px;
+  background-color: #00ff15;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 40px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+#Bookings button:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+#Bookings button a {
+  text-decoration: none;
+  color: #0a2540;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+}
+
+/* Main Contact Section */
+#Contact { 
+  background-color: #f4f7f4;
+  color: #0a2540;   
+}
+
+/* Headings & Paragraphs */
+#Contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #0a2540;
+  text-align: center;
+}
+
+#Contact h3 {
+  font-size: 1.8rem;
+  text-align: center;
+  color: #0a2540;
+}
+
+#Contact p {
+  color: #334155; 
+  text-align: center; 
+  font-size: 19px;
+}
+
+/* Contact Info List */
+#Contact ul.contact-info {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+#Contact ul.contact-info li {
+  padding: 10px 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+#Contact ul.contact-info a {
+  color: #0284c7;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+#Contact ul.contact-info a:hover {
+  color: #0a2540;
+  text-decoration: underline;
+}
+
+/* Social Media Buttons */
+#Contact ul.social-media {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  text-align: center;
+}
+
+#Contact ul.social-media li a {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: #00ff15;
+  color: #020202;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(10, 37, 64, 0.15);
+  transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+  text-align: center;
+}
+
+#Contact ul.social-media li a:hover {
+  background-color:#0a2540;
+  color: #ffffff;
+  transform: translateY(-3px);
+  text-align: center;
+}
+/*Main Footer */
+.footer {
+  background-color: #1b4332
+  color: #f8fafc; 
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;               
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #38bdf8;        
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+.footer small {
+  color: #94a3b8;            
+  font-size: 0.85rem;
+}

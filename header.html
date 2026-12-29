@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="tjay logo.jpg">
+    <title>T.Travels</title>
+</head>
+
+<body>
+    <header class="a">
+        <section>
+            <h1>Tjay-Travels</h1>
+        </section>
+
+        <div class="a">
+            <nav class="a">
+                <button class="btn"><a href="#About">About</a></button>
+                <button class="btn"><a href="#Travel">Travel</a></button>
+                <button class="btn"><a href="#Bookings">Bookings</a></button>
+                <button class="btn"><a href="#Contact">Contact</a></button>                
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div id="About" class="about">
+            <div class="about-container">
+                <h2>About</h2>
+                <p>
+                    We offer personalized travel experiences, ensuring that every trip is friendly to your preferences
+                    and interests.
+                    Our team of experts will help you plan the perfect weekend, vacations,
+                    from flights and exciting activities.
+                </p><br></br>
+
+                <div>
+                    <div>
+                        <h3>Our Story</h3>
+                        <p>
+                            Founded in early last year, we have been organizing events and travel experiences for over 2
+                            years. Our team has extensive experience in event planning,
+                            travel logistics, and customer service, ensuring that every client receives the highest
+                            level of care and attention.
+                        </p>
+                    </div><br></br>
+
+                    <div class="about-card">
+                        <h3>Our Values</h3>
+                        <ul class="values-list">
+                            <li>Customer Satisfaction</li>
+                            <li>Innovation</li>
+                            <li>Integrity</li>
+                            <li>Excellence</li>
+                            <li>Collaboration</li>
+                        </ul>
+                    </div>
+                </div><br></br>
+
+                <figure class="figuree">
+                    <img src="assests/team.jpg" width="500" height="300" alt="Our Team Picture">
+                    <figcaption>Meet our dedicated team!</figcaption>
+                </figure>
+            </div>
+        </div>
+
+
+        <section id="Travel" class="travel-section">
+            <div class="travel-container">
+                <h2>Travel</h2>
+                <p class="subtitle">Explore amazing destinations within Kenya and create unforgettable memories with our
+                travel packages.</p>               
+                <div class="travel-info-grid">
+                    <div class="info-box">
+                        <h3>Packages</h3>
+                        <ol class="packages-list">
+                            <li>
+                                <strong>Standard Package</strong>
+                                <p>Affordable option for budget-conscious travelers. Starting at <strong>Ksh
+                                        15,000</strong></p>
+                            </li>
+                            <li>
+                                <strong>Premium Package</strong>
+                                <p>Enhanced experience with additional amenities. Starting at <strong>Ksh
+                                        25,000</strong></p>
+                            </li>
+                            <li>
+                                <strong>Gold Package</strong>
+                                <p>Ultimate luxury and personalized service. Starting at <strong>Ksh 35,000</strong></p>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>Destinations We Cover</h3>
+                        <ul class="destinations-list">
+                            <li>Nairobi, Kenya</li>
+                            <li>Nakuru, Kenya</li>
+                            <li>Kisumu, Kenya</li>
+                            <li>Mombasa, Kenya</li>
+                            <li>Eldoret, Kenya</li>
+                        </ul>
+                    </div>
+                </div>
+               
+                <div class="popular-header">
+                    <h3>Popular Destinations</h3>
+                    <p>Discover unforgettable experiences with T.Travels.</p>
+                </div>
+
+                <div class="travel-row">
+                    <figure class="fig">
+                        <img src="assests/safari.jpg" width="500" height="300" alt="African Savannah Safari">
+                        <figcaption>
+                            <h4>Maasai-Mara Kenya</h4>
+                            <p>Exploring beautiful landscapes and Wild life </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="figg">
+                        <img src="assests/coast.jpg" width="500" height="300" alt="Mombasa Coastal Beach">
+                        <figcaption>
+                            <h4>Coast of Mombasa</h4>
+                            <p>Relax on beautiful coastal beaches.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="ffigg">
+                        <img src="assests/flamingoes.jpg" width="500" height="300" alt="Lake Nakuru Flamingoes">
+                        <figcaption>
+                            <h4>Lake Nakuru</h4>
+                            <p>Viewing thousands of flamingoes.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="Bookings">
+            <h2>Bookings</h2>
+            <p>Ready to book your next event or travel experience? Fill out the form below, and our team will get back
+                to you promptly.</p>
+            <form action="submit_booking.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required><br><br>
+
+                <label for="event">Event/Travel Type:</label>
+                <select id="event" name="event">
+                    <option value="event">Event</option>
+                    <option value="travel">Travel</option>
+                    <option value="both">Both</option>
+                </select><br><br>
+
+                <label for="Package">Package:</label>
+                <select id="Package" name="Package">
+                    <option value="standard">Standard</option>
+                    <option value="premium">Premium</option>
+                    <option value="gold">Gold</option>
+                </select><br><br>
+
+                <label for="details">Details:</label>
+                <textarea id="details" name="details" rows="4" cols="50"
+                    placeholder="Describe your dream vacation..."></textarea>
+            </form>
+
+            <button type="submit"><a href="https://wa.me/254106847962" target="_blank">BOOK NOW</a></button>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact</h2>
+            <p>If you have any questions or inquiries, feel free to reach out to us using the contact information below:
+            </p><br></br>
+
+            <ul class="contact-info">
+                <li><strong>Email:</strong> <a href="mailto:tjaytravels@gmail.com">tjaytravels@gmail.com</a></li>
+                <li><strong>Phone 1:</strong> <a href="tel:+254799495544">+254 799 495 544</a></li>
+                <li><strong>Phone 2:</strong> <a href="tel:+254106847962">+254 106 847 962</a></li>
+                <li><strong>Address:</strong> Naivas Building, 1st Floor, Office Number 28, Westlands, Nairobi, Kenya
+                </li>
+            </ul><br></br>
+
+            <h3>Social Media</h3><br></br>
+
+            <ul class="social-media">
+                <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://www.instagram.com/tjay.__.a/?__pwa=1" target="_blank">Instagram</a></li>
+                <li><a href="https://x.com/Abdul5702612049" target="_blank">Twitter</a></li>
+                <li><a href="https://wa.me/254106847962" target="_blank">WhatsApp</a></li>
+            </ul>
+        </section><br></br>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p><a href="mailto:abdumakanudra04@gmail.com">abdumakanudra04@gmail.com</a></p>
+                <p><small>&copy; 2026 Makandura. All rights reserved.</small></p>
+            </div>
+        </footer>
+
+    </main>
+</body>
