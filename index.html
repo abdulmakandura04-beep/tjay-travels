@@ -20,7 +20,7 @@
                 <button class="btn"><a href="#About">About</a></button>
                 <button class="btn"><a href="#Travel">Travel</a></button>
                 <button class="btn"><a href="#Bookings">Bookings</a></button>
-                <button class="btn"><a href="#Contact">Contact</a></button>                
+                <button class="btn"><a href="#Contact">Contact</a></button>
             </nav>
         </div>
     </header>
@@ -71,7 +71,7 @@
             <div class="travel-container">
                 <h2>Travel</h2>
                 <p class="subtitle">Explore amazing destinations within Kenya and create unforgettable memories with our
-                travel packages.</p>               
+                    travel packages.</p>
                 <div class="travel-info-grid">
                     <div class="info-box">
                         <h3>Packages</h3>
@@ -104,7 +104,7 @@
                         </ul>
                     </div>
                 </div>
-               
+
                 <div class="popular-header">
                     <h3>Popular Destinations</h3>
                     <p>Discover unforgettable experiences with T.Travels.</p>
@@ -142,7 +142,7 @@
             <h2>Bookings</h2>
             <p>Ready to book your next event or travel experience? Fill out the form below, and our team will get back
                 to you promptly.</p>
-            <form action="submit_booking.php" method="post">
+            <form id="bookingForm">
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required><br><br>
 
@@ -160,7 +160,7 @@
                 </select><br><br>
 
                 <label for="Package">Package:</label>
-                <select id="Package" name="Package">
+                <select id="package" name="package">
                     <option value="standard">Standard</option>
                     <option value="premium">Premium</option>
                     <option value="gold">Gold</option>
@@ -169,9 +169,10 @@
                 <label for="details">Details:</label>
                 <textarea id="details" name="details" rows="4" cols="50"
                     placeholder="Describe your dream vacation..."></textarea>
+
+                <button type="submit">BOOK NOW</button>
             </form>
 
-            <button type="submit"><a href="https://wa.me/254106847962" target="_blank">BOOK NOW</a></button>
         </section>
 
         <section id="Contact">
@@ -193,7 +194,7 @@
                 <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
                 <li><a href="https://www.instagram.com/tjay.__.a/?__pwa=1" target="_blank">Instagram</a></li>
                 <li><a href="https://x.com/Abdul5702612049" target="_blank">Twitter</a></li>
-                <li><a href="https://wa.me/254106847962?text=Hello%20Tjay%20Travels,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank">WhatsApp</a></li>
+                <li><a href="https://wa.me/254106847962" target="_blank">WhatsApp</a></li>
             </ul>
         </section><br></br>
 
@@ -205,4 +206,34 @@
         </footer>
 
     </main>
+    <script>
+        document.getElementById("bookingForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const phone = document.getElementById("phone").value;
+            const event = document.getElementById("event").value;
+            const packageType = document.getElementById("package").value;
+            const details = document.getElementById("details").value;
+
+            const message = `NEW TJAY-TRAVELS BOOKING
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Event/Travel: ${event}
+Package: ${packageType}
+Details: ${details}`;
+
+            const whatsappNumber = "254106847962";
+
+            window.open(
+                "https://wa.me/" + whatsappNumber +
+                "?text=" + encodeURIComponent(message),
+                "_blank"
+            );
+        });
+    </script>
+
 </body>
