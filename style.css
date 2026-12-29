@@ -527,28 +527,33 @@ header{
   font-size: 0.85rem;
 }
 
-
 /* Mobile Responsiveness (Screens 768px and smaller) */
 @media (max-width: 768px) {
-  .travel-section {
-    padding: 40px 15px;
-  }
-
-  .travel-section h2 {
-    font-size: 1.8rem;
-  }
-
-  .travel-info-grid {
+  /* Prevent header from forcing the page wide on phones */
+  header {
     flex-direction: column;
-    gap: 20px;
+    gap: 12px;
+    padding: 12px;
   }
 
-  .info-box {
-    padding: 22px 20px;
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
   }
-}
-/* Mobile Responsiveness (Screens 768px and smaller) */
-@media (max-width: 768px) {
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  /* About image sizing on mobile */
+  .figuree {
+    width: 95%;
+  }
+
+  /* Travel section adjustments */
   .travel-section {
     padding: 40px 15px;
   }
@@ -579,4 +584,11 @@ header{
   .ffigg {
     width: 100%;
   }
+
+  /* Prevent social buttons from forcing horizontal scroll */
+  #Contact ul.social-media {
+    gap: 15px;
+    padding: 0 15px;
+  }
 }
+
